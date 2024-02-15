@@ -19,3 +19,4 @@ RANLIB=aarch64-linux-gnu-ranlib AR=aarch64-linux-gnu-ar CXX=aarch64-linux-gnu-g+
 > [1]https://github.com/99degree/adbd-linux.git
 
 > [2]https://github.com/99degree/adbd-linux/issues/1
+> [3]https://github.com/99degree/pmaports/tree/xiaomi-miatoll
