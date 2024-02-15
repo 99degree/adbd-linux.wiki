@@ -1,0 +1,7 @@
+Kernel NAMESPACE for adbd-linux
+
+To isolate the underlying OS and boot ramdisk like Android do, There is a pivot_root for archive that goal.
+So the init script changed from switch_root to pivot_root that essentially created 2 namespaces.
+
+Detail can obtain from 
+https://github.com/99degree/adbd-linux/issues/2
